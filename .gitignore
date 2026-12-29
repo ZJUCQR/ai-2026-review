@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+post.md
+scripts/
+tmp/
+raw_images/
+*.draft.svg

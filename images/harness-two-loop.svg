@@ -1,0 +1,98 @@
+<svg class="editorial-svg" viewBox="0 0 880 348" role="img" aria-label="Agent runtime stack with Harness containing FS Memory, SKILL.md, Sandbox, and Model Weights, connected to harness-side RSI via Darwin Gödel Machine and weight-side RSI via SelfWrite" xmlns="http://www.w3.org/2000/svg">
+  <style data-standalone="1">
+    text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    text:not([fill]) { fill: #0b1320; }
+    .svg-title { font-size: 17.5px; font-weight: 700; letter-spacing: -0.02em; }
+    .svg-card-title { font-size: 14.5px; font-weight: 700; }
+    .svg-node { font-size: 13px; font-weight: 650; }
+    .svg-badge { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+    .svg-badge-solid { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.07em; }
+    .svg-badge-solid:not([fill]) { fill: #ffffff; }
+    .svg-sub { font-size: 12px; font-weight: 500; }
+    .svg-note { font-size: 12.2px; }
+    .svg-note:not([fill]) { fill: #43556d; }
+    .svg-micro { font-size: 11px; }
+    .svg-micro:not([fill]) { fill: #566a84; }
+    .svg-mono-sm { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 11.2px; font-weight: 550; }
+    .svg-mono-bold { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.2px; font-weight: 700; }
+  </style>
+
+  <defs>
+    <pattern id="dotgrid-f3" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="var(--diag-grid, rgba(2, 119, 168, 0.085))" />
+    </pattern>
+    <filter id="cardshadow-f3" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="var(--diag-shadow, rgba(11, 19, 32, 0.05))" flood-opacity="1" />
+    </filter>
+    <marker id="arr-muted-f3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-line, #647994)" />
+    </marker>
+    <marker id="arr-accent-f3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-accent, #0277a8)" />
+    </marker>
+    <marker id="arr-silver-f3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-silver, #2d4360)" />
+    </marker>
+    <marker id="arr-warn-f3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-warn, #a66321)" />
+    </marker>
+    <linearGradient id="grad-accent-f3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-silver-f3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-silver-soft, rgba(45, 67, 96, 0.08))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-warn-f3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="880" height="348" fill="var(--diag-bg, #f4f8fd)" />
+  <rect x="0" y="0" width="880" height="348" fill="url(#dotgrid-f3)" />
+
+  <text x="32" y="42" class="svg-title">Harness, Skills, and Two Paths to RSI</text>
+  <line x1="32" y1="58" x2="848" y2="58" stroke="var(--diag-border, #d4e0ee)" />
+
+  <rect x="32" y="76" width="386" height="244" rx="14" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" filter="url(#cardshadow-f3)" />
+  <text x="52" y="102" class="svg-card-title">Agent Runtime Stack</text>
+
+  <rect x="52" y="118" width="346" height="184" rx="12" fill="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" stroke="var(--diag-accent, #0277a8)" stroke-width="1.35" />
+  <text x="68" y="140" class="svg-badge" fill="var(--diag-accent, #0277a8)">HARNESS</text>
+
+  <rect x="68" y="152" width="98" height="36" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="117" y="174" text-anchor="middle" class="svg-mono-sm">FS Memory</text>
+
+  <rect x="174" y="152" width="102" height="36" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="225" y="174" text-anchor="middle" class="svg-mono-sm">SKILL.md</text>
+
+  <rect x="284" y="152" width="98" height="36" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="333" y="174" text-anchor="middle" class="svg-mono-sm">Tools &amp; Shell</text>
+
+  <rect x="68" y="204" width="314" height="80" rx="10" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent-bright, #0ea5e9)" stroke-width="1.7" filter="url(#cardshadow-f3)" />
+  <text x="225" y="249" text-anchor="middle" class="svg-card-title">Model Weights</text>
+
+  <rect x="446" y="76" width="402" height="244" rx="14" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" filter="url(#cardshadow-f3)" />
+  <text x="466" y="102" class="svg-card-title">Two Paths to RSI</text>
+
+  <rect x="486" y="120" width="322" height="38" rx="10" fill="var(--diag-bg, #f4f8fd)" stroke="var(--diag-border, #d4e0ee)" stroke-width="1.4" />
+  <text x="647" y="144" text-anchor="middle" class="svg-node">Sandbox &amp; Test Verifier</text>
+
+  <path class="svg-flow" d="M 554 158 L 554 186" fill="none" stroke="var(--diag-accent, #0277a8)" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-accent-f3)" />
+  <rect x="466" y="192" width="176" height="110" rx="10" fill="url(#grad-accent-f3)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.4" />
+  <text x="480" y="214" class="svg-badge" fill="var(--diag-accent, #0277a8)">HARNESS RSI</text>
+  <text x="480" y="238" class="svg-node">Edit Harness &amp; Skills</text>
+  <text x="480" y="260" class="svg-micro">DGM · Real Tests</text>
+  <text x="480" y="284" class="svg-mono-sm" fill="var(--diag-accent, #0277a8)">Auditable · git revert</text>
+
+  <path class="svg-flow" d="M 744 158 L 744 186" fill="none" stroke="var(--diag-warn, #a66321)" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-warn-f3)" />
+  <rect x="656" y="192" width="176" height="110" rx="10" fill="url(#grad-warn-f3)" stroke="var(--diag-warn, #a66321)" stroke-width="1.35" />
+  <text x="670" y="214" class="svg-badge" fill="var(--diag-warn, #a66321)">WEIGHT RSI</text>
+  <text x="670" y="238" class="svg-node">Low-Rank Weight Edits</text>
+  <text x="670" y="260" class="svg-micro">SelfWrite · Programmed</text>
+  <text x="670" y="284" class="svg-mono-sm" fill="var(--diag-warn, #a66321)">Narrow · Forgetting</text>
+
+  <line class="svg-flow" x1="418" y1="139" x2="480" y2="139" stroke="var(--diag-line, #647994)" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-muted-f3)" />
+
+</svg>

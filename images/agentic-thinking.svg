@@ -1,0 +1,94 @@
+<svg class="editorial-svg" viewBox="0 0 880 214" role="img" aria-label="Comparison of 2025 isolated reasoning thinking versus 2026 closed-loop agentic thinking" xmlns="http://www.w3.org/2000/svg">
+  <style data-standalone="1">
+    text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    text:not([fill]) { fill: #0b1320; }
+    .svg-title { font-size: 17.5px; font-weight: 700; letter-spacing: -0.02em; }
+    .svg-card-title { font-size: 14.5px; font-weight: 700; }
+    .svg-node { font-size: 13px; font-weight: 650; }
+    .svg-badge { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+    .svg-badge-solid { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.07em; }
+    .svg-badge-solid:not([fill]) { fill: #ffffff; }
+    .svg-sub { font-size: 12px; font-weight: 500; }
+    .svg-note { font-size: 12.2px; }
+    .svg-note:not([fill]) { fill: #43556d; }
+    .svg-micro { font-size: 11px; }
+    .svg-micro:not([fill]) { fill: #566a84; }
+    .svg-mono-sm { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 11.2px; font-weight: 550; }
+    .svg-mono-bold { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.2px; font-weight: 700; }
+  </style>
+
+  <defs>
+    <pattern id="dotgrid-f1" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="var(--diag-grid, rgba(2, 119, 168, 0.085))" />
+    </pattern>
+    <filter id="cardshadow-f1" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="var(--diag-shadow, rgba(11, 19, 32, 0.05))" flood-opacity="1" />
+    </filter>
+    <marker id="arr-muted-f1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-line, #647994)" />
+    </marker>
+    <marker id="arr-accent-f1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-accent, #0277a8)" />
+    </marker>
+    <marker id="arr-silver-f1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-silver, #2d4360)" />
+    </marker>
+    <marker id="arr-warn-f1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-warn, #a66321)" />
+    </marker>
+    <linearGradient id="grad-accent-f1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-silver-f1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-silver-soft, rgba(45, 67, 96, 0.08))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-warn-f1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="880" height="214" fill="var(--diag-bg, #f4f8fd)" />
+  <rect x="0" y="0" width="880" height="214" fill="url(#dotgrid-f1)" />
+
+  <text x="32" y="42" class="svg-title">From Isolated Reasoning to Closed-Loop Agentic Action</text>
+  <line x1="32" y1="58" x2="848" y2="58" stroke="var(--diag-border, #d4e0ee)" />
+
+  <rect x="32" y="76" width="388" height="106" rx="12" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" filter="url(#cardshadow-f1)" />
+  <rect x="48" y="90" width="136" height="22" rx="11" fill="var(--diag-muted-bg, #e7eff8)" />
+  <text x="116" y="105" text-anchor="middle" class="svg-badge" fill="var(--diag-muted, #566a84)">2025 · REASONING</text>
+
+  <rect x="48" y="128" width="66" height="36" rx="8" fill="var(--diag-bg, #f4f8fd)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="81" y="150" text-anchor="middle" class="svg-mono-sm">Prompt</text>
+  <line x1="114" y1="146" x2="132" y2="146" stroke="var(--diag-line, #647994)" stroke-width="1.5" marker-end="url(#arr-muted-f1)" />
+
+  <rect x="136" y="126" width="174" height="40" rx="8" fill="var(--diag-muted-bg, #e7eff8)" stroke="var(--diag-border, #d4e0ee)" stroke-dasharray="4 3" />
+  <circle cx="164" cy="146" r="4.5" fill="var(--diag-line, #647994)" opacity="0.45" />
+  <circle cx="188" cy="146" r="4.5" fill="var(--diag-line, #647994)" opacity="0.65" />
+  <circle cx="212" cy="146" r="4.5" fill="var(--diag-line, #647994)" opacity="0.85" />
+  <circle cx="236" cy="146" r="4.5" fill="var(--diag-line, #647994)" opacity="0.65" />
+  <text x="278" y="150" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">CoT</text>
+
+  <line x1="310" y1="146" x2="328" y2="146" stroke="var(--diag-line, #647994)" stroke-width="1.5" marker-end="url(#arr-muted-f1)" />
+  <rect x="332" y="128" width="72" height="36" rx="8" fill="var(--diag-bg, #f4f8fd)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="368" y="150" text-anchor="middle" class="svg-mono-sm">Answer</text>
+
+  <rect x="440" y="76" width="408" height="106" rx="12" fill="url(#grad-accent-f1)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.4" filter="url(#cardshadow-f1)" />
+  <rect x="456" y="90" width="128" height="22" rx="11" fill="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+  <text x="520" y="105" text-anchor="middle" class="svg-badge" fill="var(--diag-accent, #0277a8)">2026 · AGENTIC</text>
+
+  <rect x="456" y="124" width="84" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.25" />
+  <text x="498" y="145" text-anchor="middle" class="svg-node">Plan</text>
+  <line x1="540" y1="141" x2="564" y2="141" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" marker-end="url(#arr-accent-f1)" />
+
+  <rect x="568" y="124" width="110" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.25" />
+  <text x="623" y="145" text-anchor="middle" class="svg-node">Act via Tools</text>
+  <line x1="678" y1="141" x2="702" y2="141" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" marker-end="url(#arr-accent-f1)" />
+
+  <rect x="706" y="124" width="126" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent-bright, #0ea5e9)" stroke-width="1.5" />
+  <text x="769" y="145" text-anchor="middle" class="svg-node" fill="var(--diag-accent, #0277a8)">World Feedback</text>
+
+  <path class="svg-flow" d="M 769 158 L 769 173 L 498 173 L 498 162" fill="none" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arr-accent-f1)" />
+
+</svg>

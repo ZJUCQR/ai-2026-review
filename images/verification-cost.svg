@@ -1,0 +1,111 @@
+<svg class="editorial-svg" viewBox="0 0 880 346" role="img" aria-label="First-principles comparison of expected retry cost for software patches verified by pytest versus HD video diffusion verified by humans" xmlns="http://www.w3.org/2000/svg">
+  <style data-standalone="1">
+    text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    text:not([fill]) { fill: #0b1320; }
+    .svg-title { font-size: 17.5px; font-weight: 700; letter-spacing: -0.02em; }
+    .svg-card-title { font-size: 14.5px; font-weight: 700; }
+    .svg-node { font-size: 13px; font-weight: 650; }
+    .svg-badge { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+    .svg-badge-solid { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.07em; }
+    .svg-badge-solid:not([fill]) { fill: #ffffff; }
+    .svg-sub { font-size: 12px; font-weight: 500; }
+    .svg-note { font-size: 12.2px; }
+    .svg-note:not([fill]) { fill: #43556d; }
+    .svg-micro { font-size: 11px; }
+    .svg-micro:not([fill]) { fill: #566a84; }
+    .svg-mono-sm { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 11.2px; font-weight: 550; }
+    .svg-mono-bold { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.2px; font-weight: 700; }
+  </style>
+
+  <defs>
+    <pattern id="dotgrid-f2" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="var(--diag-grid, rgba(2, 119, 168, 0.085))" />
+    </pattern>
+    <filter id="cardshadow-f2" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="var(--diag-shadow, rgba(11, 19, 32, 0.05))" flood-opacity="1" />
+    </filter>
+    <marker id="arr-muted-f2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-line, #647994)" />
+    </marker>
+    <marker id="arr-accent-f2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-accent, #0277a8)" />
+    </marker>
+    <marker id="arr-silver-f2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-silver, #2d4360)" />
+    </marker>
+    <marker id="arr-warn-f2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-warn, #a66321)" />
+    </marker>
+    <linearGradient id="grad-accent-f2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-silver-f2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-silver-soft, rgba(45, 67, 96, 0.08))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-warn-f2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="880" height="346" fill="var(--diag-bg, #f4f8fd)" />
+  <rect x="0" y="0" width="880" height="346" fill="url(#dotgrid-f2)" />
+
+  <text x="32" y="42" class="svg-title">Verification Cost: Why 1/p Retries Work for Software, Not Video</text>
+  <line x1="32" y1="58" x2="848" y2="58" stroke="var(--diag-border, #d4e0ee)" />
+
+  <rect x="32" y="74" width="816" height="44" rx="10" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.25" filter="url(#cardshadow-f2)" />
+  <text x="440" y="101" text-anchor="middle" class="svg-mono-bold" fill="var(--diag-accent, #0277a8)">Effective Cost  =  1/p Tries  x  Generation + Verification</text>
+
+  <!-- Left Panel: Software (Glacier Cyan) -->
+  <rect x="32" y="136" width="398" height="184" rx="12" fill="url(#grad-accent-f2)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.4" filter="url(#cardshadow-f2)" />
+  <text x="52" y="166" class="svg-card-title">Code Patch · p = 20%</text>
+  <rect x="326" y="149" width="84" height="22" rx="11" fill="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+  <text x="368" y="164" text-anchor="middle" class="svg-badge" fill="var(--diag-accent, #0277a8)">LOW COST</text>
+
+  <rect x="52" y="188" width="60" height="32" rx="6" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" opacity="0.75" />
+  <text x="82" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">fail</text>
+  <rect x="122" y="188" width="60" height="32" rx="6" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" opacity="0.75" />
+  <text x="152" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">fail</text>
+  <rect x="192" y="188" width="60" height="32" rx="6" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" opacity="0.75" />
+  <text x="222" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">fail</text>
+  <rect x="262" y="188" width="60" height="32" rx="6" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" opacity="0.75" />
+  <text x="292" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">fail</text>
+  <rect x="332" y="188" width="78" height="32" rx="6" fill="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" stroke="var(--diag-accent, #0277a8)" stroke-width="1.8" />
+  <text x="371" y="208" text-anchor="middle" class="svg-mono-bold" fill="var(--diag-accent, #0277a8)">PASS</text>
+
+  <rect x="52" y="242" width="172" height="54" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="138" y="264" text-anchor="middle" class="svg-node">Text Tokens</text>
+  <text x="138" y="284" text-anchor="middle" class="svg-badge" fill="var(--diag-accent, #0277a8)">FRACTIONS OF A CENT</text>
+
+  <rect x="238" y="242" width="172" height="54" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="324" y="264" text-anchor="middle" class="svg-node">pytest on CPU</text>
+  <text x="324" y="284" text-anchor="middle" class="svg-badge" fill="var(--diag-accent, #0277a8)">~50 MS DETERMINISTIC</text>
+
+  <!-- Right Panel: Video (Champagne-Amber Bottleneck) -->
+  <rect x="450" y="136" width="398" height="184" rx="12" fill="url(#grad-warn-f2)" stroke="var(--diag-warn, #a66321)" stroke-width="1.4" filter="url(#cardshadow-f2)" />
+  <text x="470" y="166" class="svg-card-title">15s HD Video · p = 20%</text>
+  <rect x="742" y="149" width="88" height="22" rx="11" fill="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" />
+  <text x="786" y="164" text-anchor="middle" class="svg-badge" fill="var(--diag-warn, #a66321)">HIGH COST</text>
+
+  <rect x="470" y="188" width="58" height="32" rx="5" fill="var(--diag-card, #ffffff)" stroke="var(--diag-warn, #a66321)" stroke-width="1.1" opacity="0.7" />
+  <text x="499" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-warn, #a66321)">morph</text>
+  <rect x="538" y="188" width="58" height="32" rx="5" fill="var(--diag-card, #ffffff)" stroke="var(--diag-warn, #a66321)" stroke-width="1.1" opacity="0.7" />
+  <text x="567" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-warn, #a66321)">drift</text>
+  <rect x="606" y="188" width="58" height="32" rx="5" fill="var(--diag-card, #ffffff)" stroke="var(--diag-warn, #a66321)" stroke-width="1.1" opacity="0.7" />
+  <text x="635" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-warn, #a66321)">hand</text>
+  <rect x="674" y="188" width="58" height="32" rx="5" fill="var(--diag-card, #ffffff)" stroke="var(--diag-warn, #a66321)" stroke-width="1.1" opacity="0.7" />
+  <text x="703" y="208" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-warn, #a66321)">flicker</text>
+  <rect x="742" y="188" width="86" height="32" rx="5" fill="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" stroke="var(--diag-warn, #a66321)" stroke-width="1.8" />
+  <text x="785" y="208" text-anchor="middle" class="svg-mono-bold" fill="var(--diag-warn, #a66321)">USABLE</text>
+
+  <rect x="470" y="242" width="172" height="54" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="556" y="264" text-anchor="middle" class="svg-node">Video Diffusion</text>
+  <text x="556" y="284" text-anchor="middle" class="svg-badge" fill="var(--diag-warn, #a66321)">HEAVY GPU MINUTES</text>
+
+  <rect x="656" y="242" width="172" height="54" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />
+  <text x="742" y="264" text-anchor="middle" class="svg-node">Human Eyeballs</text>
+  <text x="742" y="284" text-anchor="middle" class="svg-badge" fill="var(--diag-warn, #a66321)">MANUAL REVIEW</text>
+
+</svg>

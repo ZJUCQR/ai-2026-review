@@ -1,0 +1,100 @@
+<svg class="editorial-svg" viewBox="0 0 880 318" role="img" aria-label="Single-page causal synthesis map connecting 2026 breakthroughs across agentic loops, formal math, harnesses, architectures, omni video, and world models" xmlns="http://www.w3.org/2000/svg">
+  <style data-standalone="1">
+    text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    text:not([fill]) { fill: #0b1320; }
+    .svg-title { font-size: 17.5px; font-weight: 700; letter-spacing: -0.02em; }
+    .svg-card-title { font-size: 14.5px; font-weight: 700; }
+    .svg-node { font-size: 13px; font-weight: 650; }
+    .svg-badge { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+    .svg-badge-solid { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.07em; }
+    .svg-badge-solid:not([fill]) { fill: #ffffff; }
+    .svg-sub { font-size: 12px; font-weight: 500; }
+    .svg-note { font-size: 12.2px; }
+    .svg-note:not([fill]) { fill: #43556d; }
+    .svg-micro { font-size: 11px; }
+    .svg-micro:not([fill]) { fill: #566a84; }
+    .svg-mono-sm { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 11.2px; font-weight: 550; }
+    .svg-mono-bold { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.2px; font-weight: 700; }
+  </style>
+
+  <defs>
+    <pattern id="dotgrid-fg" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="var(--diag-grid, rgba(2, 119, 168, 0.085))" />
+    </pattern>
+    <filter id="cardshadow-fg" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="var(--diag-shadow, rgba(11, 19, 32, 0.05))" flood-opacity="1" />
+    </filter>
+    <marker id="arr-muted-fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-line, #647994)" />
+    </marker>
+    <marker id="arr-accent-fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-accent, #0277a8)" />
+    </marker>
+    <marker id="arr-silver-fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-silver, #2d4360)" />
+    </marker>
+    <marker id="arr-warn-fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-warn, #a66321)" />
+    </marker>
+    <linearGradient id="grad-accent-fg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-silver-fg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-silver-soft, rgba(45, 67, 96, 0.08))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-warn-fg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="880" height="318" fill="var(--diag-bg, #f4f8fd)" />
+  <rect x="0" y="0" width="880" height="318" fill="url(#dotgrid-fg)" />
+
+  <text x="32" y="42" class="svg-title">2026 at a Glance, Closed-Loop Verification Chain</text>
+  <line x1="32" y1="58" x2="848" y2="58" stroke="var(--diag-border, #d4e0ee)" />
+
+  <!-- Row 1 -->
+  <rect x="32" y="78" width="246" height="72" rx="11" fill="url(#grad-accent-fg)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.35" filter="url(#cardshadow-fg)" />
+  <text x="48" y="103" class="svg-badge" fill="var(--diag-accent, #0277a8)">AGENTIC LOOPS</text>
+  <text x="48" y="130" class="svg-card-title">Models enter real shells</text>
+
+  <line class="svg-flow" x1="278" y1="114" x2="310" y2="114" stroke="var(--diag-accent, #0277a8)" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#arr-accent-fg)" />
+
+  <rect x="316" y="78" width="248" height="72" rx="11" fill="url(#grad-accent-fg)" stroke="var(--diag-accent-bright, #0ea5e9)" stroke-width="1.35" filter="url(#cardshadow-fg)" />
+  <text x="332" y="103" class="svg-badge" fill="var(--diag-accent, #0277a8)">FORMAL MATH &amp; COST</text>
+  <text x="332" y="130" class="svg-card-title">Lean 4 proves RH, 1/p ROI</text>
+
+  <line class="svg-flow" x1="564" y1="114" x2="596" y2="114" stroke="var(--diag-accent, #0277a8)" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#arr-accent-fg)" />
+
+  <rect x="602" y="78" width="246" height="72" rx="11" fill="url(#grad-silver-fg)" stroke="var(--diag-silver, #2d4360)" stroke-width="1.25" filter="url(#cardshadow-fg)" />
+  <text x="618" y="103" class="svg-badge" fill="var(--diag-silver, #2d4360)">HARNESS &amp; RSI</text>
+  <text x="618" y="130" class="svg-card-title">Skills and harness edits</text>
+
+  <path class="svg-flow" d="M 725 150 L 725 178" fill="none" stroke="var(--diag-silver, #2d4360)" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-silver-fg)" />
+
+  <!-- Row 2 -->
+  <rect x="602" y="184" width="246" height="72" rx="11" fill="url(#grad-accent-fg)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.35" filter="url(#cardshadow-fg)" />
+  <text x="618" y="209" class="svg-badge" fill="var(--diag-accent, #0277a8)">ARCHITECTURES</text>
+  <text x="618" y="236" class="svg-card-title">MoE, Looped Transformer</text>
+
+  <line class="svg-flow" x1="602" y1="220" x2="570" y2="220" stroke="var(--diag-line, #647994)" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-muted-fg)" />
+
+  <rect x="316" y="184" width="248" height="72" rx="11" fill="url(#grad-warn-fg)" stroke="var(--diag-warn, #a66321)" stroke-width="1.35" filter="url(#cardshadow-fg)" />
+  <text x="332" y="209" class="svg-badge" fill="var(--diag-warn, #a66321)">VIDEO GENERATION</text>
+  <text x="332" y="236" class="svg-card-title">Omni A/V, X-Forcing</text>
+
+  <line class="svg-flow" x1="316" y1="220" x2="284" y2="220" stroke="var(--diag-warn, #a66321)" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr-warn-fg)" />
+
+  <rect x="32" y="184" width="246" height="72" rx="11" fill="url(#grad-silver-fg)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.35" filter="url(#cardshadow-fg)" />
+  <text x="48" y="209" class="svg-badge" fill="var(--diag-accent, #0277a8)">WORLD &amp; ROBOTICS</text>
+  <text x="48" y="236" class="svg-card-title">JEPA, RUA, and Control</text>
+
+  <!-- Closing feedback loop -->
+  <path class="svg-flow" d="M 155 256 L 155 288 L 862 288 L 862 114 L 852 114" fill="none" stroke="var(--diag-accent, #0277a8)" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.6" />
+  <path class="svg-flow" d="M 155 184 L 155 156" fill="none" stroke="var(--diag-accent, #0277a8)" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#arr-accent-fg)" />
+  <rect x="332" y="274" width="290" height="26" rx="13" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.15" />
+  <text x="477" y="291" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-accent, #0277a8)">World models prune costly retries</text>
+
+</svg>

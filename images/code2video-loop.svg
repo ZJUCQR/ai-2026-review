@@ -1,0 +1,84 @@
+<svg class="editorial-svg" viewBox="0 0 880 244" role="img" aria-label="Code2Video workflow looping across writing code in Remotion, Manim, and Blender, deterministic rendering, reviewing sampled frames, transcripts, or native audio-video, and patching code" xmlns="http://www.w3.org/2000/svg">
+  <style data-standalone="1">
+    text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    text:not([fill]) { fill: #0b1320; }
+    .svg-title { font-size: 17.5px; font-weight: 700; letter-spacing: -0.02em; }
+    .svg-card-title { font-size: 14.5px; font-weight: 700; }
+    .svg-node { font-size: 13px; font-weight: 650; }
+    .svg-badge { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+    .svg-badge-solid { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.07em; }
+    .svg-badge-solid:not([fill]) { fill: #ffffff; }
+    .svg-sub { font-size: 12px; font-weight: 500; }
+    .svg-note { font-size: 12.2px; }
+    .svg-note:not([fill]) { fill: #43556d; }
+    .svg-micro { font-size: 11px; }
+    .svg-micro:not([fill]) { fill: #566a84; }
+    .svg-mono-sm { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 11.2px; font-weight: 550; }
+    .svg-mono-bold { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.2px; font-weight: 700; }
+  </style>
+
+  <defs>
+    <pattern id="dotgrid-fc2v" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="var(--diag-grid, rgba(2, 119, 168, 0.085))" />
+    </pattern>
+    <filter id="cardshadow-fc2v" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="var(--diag-shadow, rgba(11, 19, 32, 0.05))" flood-opacity="1" />
+    </filter>
+    <marker id="arr-muted-fc2v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-line, #647994)" />
+    </marker>
+    <marker id="arr-accent-fc2v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-accent, #0277a8)" />
+    </marker>
+    <marker id="arr-silver-fc2v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-silver, #2d4360)" />
+    </marker>
+    <marker id="arr-warn-fc2v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-warn, #a66321)" />
+    </marker>
+    <linearGradient id="grad-accent-fc2v" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-silver-fc2v" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-silver-soft, rgba(45, 67, 96, 0.08))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-warn-fc2v" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="880" height="244" fill="var(--diag-bg, #f4f8fd)" />
+  <rect x="0" y="0" width="880" height="244" fill="url(#dotgrid-fc2v)" />
+
+  <text x="440" y="42" text-anchor="middle" class="svg-title">Code2Video Workflow</text>
+  <line x1="32" y1="58" x2="848" y2="58" stroke="var(--diag-border, #d4e0ee)" />
+
+  <rect x="32" y="84" width="224" height="72" rx="11" fill="url(#grad-accent-fc2v)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.4" filter="url(#cardshadow-fc2v)" />
+  <text x="144" y="110" text-anchor="middle" class="svg-badge" fill="var(--diag-accent, #0277a8)">WRITE CODE</text>
+  <text x="144" y="135" text-anchor="middle" class="svg-node">Remotion · Manim · Blender</text>
+
+  <line class="svg-flow" x1="256" y1="120" x2="284" y2="120" stroke="var(--diag-accent, #0277a8)" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-accent-fc2v)" />
+
+  <rect x="290" y="84" width="150" height="72" rx="11" fill="url(#grad-accent-fc2v)" stroke="var(--diag-accent-bright, #0ea5e9)" stroke-width="1.4" filter="url(#cardshadow-fc2v)" />
+  <text x="365" y="110" text-anchor="middle" class="svg-badge" fill="var(--diag-accent, #0277a8)">RENDER</text>
+  <text x="365" y="135" text-anchor="middle" class="svg-node">Exact Frames</text>
+
+  <line class="svg-flow" x1="440" y1="120" x2="468" y2="120" stroke="var(--diag-silver, #2d4360)" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-silver-fc2v)" />
+
+  <rect x="474" y="84" width="196" height="72" rx="11" fill="url(#grad-silver-fc2v)" stroke="var(--diag-silver, #2d4360)" stroke-width="1.35" filter="url(#cardshadow-fc2v)" />
+  <text x="572" y="110" text-anchor="middle" class="svg-badge" fill="var(--diag-silver, #2d4360)">REVIEW</text>
+  <text x="572" y="135" text-anchor="middle" class="svg-node">Frames · Transcript · A/V</text>
+
+  <line class="svg-flow" x1="670" y1="120" x2="698" y2="120" stroke="var(--diag-accent, #0277a8)" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-accent-fc2v)" />
+
+  <rect x="704" y="84" width="144" height="72" rx="11" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.35" filter="url(#cardshadow-fc2v)" />
+  <text x="776" y="110" text-anchor="middle" class="svg-badge" fill="var(--diag-accent, #0277a8)">PATCH</text>
+  <text x="776" y="135" text-anchor="middle" class="svg-node">Refine Code</text>
+
+  <path class="svg-flow" d="M 776 156 L 776 198 L 144 198 L 144 162" fill="none" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr-accent-fc2v)" />
+  <rect x="336" y="185" width="248" height="24" rx="12" fill="var(--diag-card, #ffffff)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.1" />
+  <text x="460" y="201" text-anchor="middle" class="svg-mono-sm" fill="var(--diag-accent, #0277a8)">Iterate in code, zero pixel rerolls</text>
+
+</svg>

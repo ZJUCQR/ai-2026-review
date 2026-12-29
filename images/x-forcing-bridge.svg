@@ -1,0 +1,85 @@
+<svg class="editorial-svg" viewBox="0 0 880 498" role="img" aria-label="Survey taxonomy of the X-Forcing paradigm organized into Foundations, Teacher and Horizon, and Chunking and Memory" xmlns="http://www.w3.org/2000/svg">
+  <style data-standalone="1">
+    text { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    text:not([fill]) { fill: #0b1320; }
+    .svg-title { font-size: 17.5px; font-weight: 700; letter-spacing: -0.02em; }
+    .svg-card-title { font-size: 14.5px; font-weight: 700; }
+    .svg-node { font-size: 13px; font-weight: 650; }
+    .svg-badge { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+    .svg-badge-solid { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.07em; }
+    .svg-badge-solid:not([fill]) { fill: #ffffff; }
+    .svg-sub { font-size: 12px; font-weight: 500; }
+    .svg-note { font-size: 12.2px; }
+    .svg-note:not([fill]) { fill: #43556d; }
+    .svg-micro { font-size: 11px; }
+    .svg-micro:not([fill]) { fill: #566a84; }
+    .svg-mono-sm { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 11.2px; font-weight: 550; }
+    .svg-mono-bold { font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12.2px; font-weight: 700; }
+  </style>
+
+  <defs>
+    <pattern id="dotgrid-fxf" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="var(--diag-grid, rgba(2, 119, 168, 0.085))" />
+    </pattern>
+    <filter id="cardshadow-fxf" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="var(--diag-shadow, rgba(11, 19, 32, 0.05))" flood-opacity="1" />
+    </filter>
+    <marker id="arr-muted-fxf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-line, #647994)" />
+    </marker>
+    <marker id="arr-accent-fxf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-accent, #0277a8)" />
+    </marker>
+    <marker id="arr-silver-fxf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-silver, #2d4360)" />
+    </marker>
+    <marker id="arr-warn-fxf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--diag-warn, #a66321)" />
+    </marker>
+    <linearGradient id="grad-accent-fxf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-accent-soft, rgba(2, 119, 168, 0.09))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-silver-fxf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-silver-soft, rgba(45, 67, 96, 0.08))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+    <linearGradient id="grad-warn-fxf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--diag-warn-soft, rgba(166, 99, 33, 0.10))" />
+      <stop offset="100%" stop-color="var(--diag-card, #ffffff)" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="880" height="498" fill="var(--diag-bg, #f4f8fd)" />
+  <rect x="0" y="0" width="880" height="498" fill="url(#dotgrid-fxf)" />
+  <text x="440" y="40" text-anchor="middle" class="svg-title">Taxonomy of the X-Forcing Paradigm</text>
+  <line x1="32" y1="56" x2="848" y2="56" stroke="var(--diag-border, #d4e0ee)" />
+  <line x1="384" y1="131" x2="406" y2="131" stroke="var(--diag-silver, #2d4360)" stroke-width="1.45" />  <line x1="406" y1="91" x2="406" y2="171" stroke="var(--diag-silver, #2d4360)" stroke-width="1.45" />
+  <line x1="406" y1="91" x2="428" y2="91" stroke="var(--diag-silver, #2d4360)" stroke-width="1.45" />
+  <line x1="406" y1="131" x2="428" y2="131" stroke="var(--diag-silver, #2d4360)" stroke-width="1.45" />
+  <line x1="406" y1="171" x2="428" y2="171" stroke="var(--diag-silver, #2d4360)" stroke-width="1.45" />
+  <line x1="384" y1="269" x2="406" y2="269" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />  <line x1="406" y1="229" x2="406" y2="309" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="406" y1="229" x2="428" y2="229" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="406" y1="269" x2="428" y2="269" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="406" y1="309" x2="428" y2="309" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="384" y1="407" x2="406" y2="407" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />  <line x1="406" y1="367" x2="406" y2="447" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="406" y1="367" x2="428" y2="367" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="406" y1="407" x2="428" y2="407" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="406" y1="447" x2="428" y2="447" stroke="var(--diag-accent, #0277a8)" stroke-width="1.45" />
+  <line x1="174" y1="269" x2="195" y2="269" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" />  <line x1="195" y1="131" x2="195" y2="407" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" />
+  <line x1="195" y1="131" x2="216" y2="131" stroke="var(--diag-silver, #2d4360)" stroke-width="1.6" />
+  <line x1="195" y1="269" x2="216" y2="269" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" />
+  <line x1="195" y1="407" x2="216" y2="407" stroke="var(--diag-accent, #0277a8)" stroke-width="1.6" />
+  <rect x="28" y="241" width="146" height="56" rx="12" fill="url(#grad-accent-fxf)" stroke="var(--diag-accent-bright, #0ea5e9)" stroke-width="1.5" filter="url(#cardshadow-fxf)" />  <text x="101" y="275" text-anchor="middle" class="svg-card-title">X-Forcing</text>
+  <rect x="216" y="109" width="168" height="44" rx="10" fill="url(#grad-silver-fxf)" stroke="var(--diag-silver, #2d4360)" stroke-width="1.35" filter="url(#cardshadow-fxf)" />  <text x="300" y="136" text-anchor="middle" class="svg-node" fill="var(--diag-silver, #2d4360)">Foundations</text>
+  <rect x="216" y="247" width="168" height="44" rx="10" fill="url(#grad-accent-fxf)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.35" filter="url(#cardshadow-fxf)" />  <text x="300" y="274" text-anchor="middle" class="svg-node" fill="var(--diag-accent, #0277a8)">Teacher &amp; Horizon</text>
+  <rect x="216" y="385" width="168" height="44" rx="10" fill="url(#grad-accent-fxf)" stroke="var(--diag-accent, #0277a8)" stroke-width="1.35" filter="url(#cardshadow-fxf)" />  <text x="300" y="412" text-anchor="middle" class="svg-node" fill="var(--diag-accent, #0277a8)">Chunking &amp; Memory</text>
+  <rect x="428" y="74" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="80" width="3.5" height="22" rx="1.75" fill="var(--diag-silver, #2d4360)" />  <text x="442" y="95" class="svg-node">Diffusion Forcing</text>  <line x1="586" y1="82" x2="586" y2="100" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="95" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">Per-token independent noise levels</text>
+  <rect x="428" y="114" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="120" width="3.5" height="22" rx="1.75" fill="var(--diag-silver, #2d4360)" />  <text x="442" y="135" class="svg-node">CausVid</text>  <line x1="586" y1="122" x2="586" y2="140" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="135" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">4-step causal DMD + rolling KV</text>
+  <rect x="428" y="154" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="160" width="3.5" height="22" rx="1.75" fill="var(--diag-silver, #2d4360)" />  <text x="442" y="175" class="svg-node">Self Forcing</text>  <line x1="586" y1="162" x2="586" y2="180" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="175" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">Student rollout DMD supervision</text>
+  <rect x="428" y="212" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="218" width="3.5" height="22" rx="1.75" fill="var(--diag-accent, #0277a8)" />  <text x="442" y="233" class="svg-node">Self-Forcing++</text>  <line x1="586" y1="220" x2="586" y2="238" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="233" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">Minute-scale long rollout DMD</text>
+  <rect x="428" y="252" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="258" width="3.5" height="22" rx="1.75" fill="var(--diag-accent, #0277a8)" />  <text x="442" y="273" class="svg-node">Causal Forcing</text>  <line x1="586" y1="260" x2="586" y2="278" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="273" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">AR teacher init + reverse-KL</text>
+  <rect x="428" y="292" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="298" width="3.5" height="22" rx="1.75" fill="var(--diag-accent, #0277a8)" />  <text x="442" y="313" class="svg-node">Context Forcing</text>  <line x1="586" y1="300" x2="586" y2="318" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="313" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">Long teacher + Slow-Fast Memory</text>
+  <rect x="428" y="350" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="356" width="3.5" height="22" rx="1.75" fill="var(--diag-accent, #0277a8)" />  <text x="442" y="371" class="svg-node">Flex-Forcing</text>  <line x1="586" y1="358" x2="586" y2="376" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="371" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">Flexible chunking + K-Projection</text>
+  <rect x="428" y="390" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="396" width="3.5" height="22" rx="1.75" fill="var(--diag-accent, #0277a8)" />  <text x="442" y="411" class="svg-node">Disen-Forcing</text>  <line x1="586" y1="398" x2="586" y2="416" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="411" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">Sparse anchor heads keep motion</text>
+  <rect x="428" y="430" width="420" height="34" rx="8" fill="var(--diag-card, #ffffff)" stroke="var(--diag-border, #d4e0ee)" />  <rect x="428" y="436" width="3.5" height="22" rx="1.75" fill="var(--diag-accent, #0277a8)" />  <text x="442" y="451" class="svg-node">Ring Forcing</text>  <line x1="586" y1="438" x2="586" y2="456" stroke="var(--diag-border, #d4e0ee)" />  <text x="598" y="451" class="svg-mono-sm" fill="var(--diag-muted, #566a84)">Reverse loops + sparse RoPE</text>
+</svg>
